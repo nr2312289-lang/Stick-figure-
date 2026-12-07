@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Stick Brawl</string>
+    <string name="game_subtitle">2-PLAYER ARENA DUEL</string>
+    <string name="btn_two_player">2 PLAYER</string>
+    <string name="btn_how_to_play">HOW TO PLAY</string>
+    <string name="btn_rematch">REMATCH</string>
+    <string name="btn_main_menu">MAIN MENU</string>
+    <string name="btn_resume">RESUME</string>
+    <string name="btn_restart">RESTART MATCH</string>
+    <string name="btn_back">BACK</string>
+    <string name="cd_pause">Pause game</string>
+    <string name="cd_sound_toggle">Toggle sound effects</string>
+    <string name="cd_p1_left">Player 1 move left</string>
+    <string name="cd_p1_right">Player 1 move right</string>
+    <string name="cd_p1_jump">Player 1 jump</string>
+    <string name="cd_p1_punch">Player 1 punch</string>
+    <string name="cd_p1_kick">Player 1 kick</string>
+    <string name="cd_p1_block">Player 1 block</string>
+    <string name="cd_p2_left">Player 2 move left</string>
+    <string name="cd_p2_right">Player 2 move right</string>
+    <string name="cd_p2_jump">Player 2 jump</string>
+    <string name="cd_p2_punch">Player 2 punch</string>
+    <string name="cd_p2_kick">Player 2 kick</string>
+    <string name="cd_p2_block">Player 2 block</string>
+</resources>

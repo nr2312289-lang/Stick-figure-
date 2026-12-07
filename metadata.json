@@ -1,0 +1,6 @@
+{
+  "name": "Stick Brawl",
+  "description": "A local 2-player 2D stick man fighting game with dual multi-touch arcade pads, best-of-3 rounds, and synthesized sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
